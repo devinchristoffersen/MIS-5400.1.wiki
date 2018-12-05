@@ -1,0 +1,2 @@
+Welcome to the MIS-5400.1 wiki!
+This takes data on avocados from an csv and puts it into a local database. It then creates an api to access the data. This will be used to connect it to visualization software.
